@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Slide Spec",
+  "type": "object",
+  "required": ["slideId", "type", "title", "bodyPoints", "visualBrief", "speakerNotes", "sources"],
+  "properties": {
+    "slideId": { "type": "string" },
+    "type": { "enum": ["cover", "toc", "section-divider", "content", "summary"] },
+    "title": { "type": "string" },
+    "kicker": { "type": "string" },
+    "subtitle": { "type": "string" },
+    "bodyPoints": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidence": { "type": "string" },
+    "summaryPoints": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sections": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "visualBrief": {
+      "type": "object",
+      "required": ["purpose", "subject", "style", "composition", "imagePrompt"],
+      "properties": {
+        "purpose": { "type": "string" },
+        "subject": { "type": "string" },
+        "style": { "type": "string" },
+        "composition": { "type": "string" },
+        "imagePrompt": { "type": "string" }
+      }
+    },
+    "speakerNotes": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "intake.schema.json#/$defs/source" }
+    }
+  }
+}

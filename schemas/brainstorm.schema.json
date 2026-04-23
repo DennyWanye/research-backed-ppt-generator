@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brainstorm Result",
+  "type": "object",
+  "required": ["topicBrief", "thesis", "hook", "argumentStructure", "sections"],
+  "properties": {
+    "topicBrief": { "type": "string" },
+    "thesis": { "type": "string" },
+    "hook": { "type": "string" },
+    "argumentStructure": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "goal", "promptQuestion"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "goal": { "type": "string" },
+          "promptQuestion": { "type": "string" }
+        }
+      }
+    }
+  }
+}

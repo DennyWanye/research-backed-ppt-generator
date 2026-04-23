@@ -1,0 +1,86 @@
+[
+  {
+    "cardId": "c01",
+    "sectionId": "section-1",
+    "sectionTitle": "Why this shift has become impossible to ignore",
+    "pageGoal": "Establish why the topic demands a new interpretation right now.",
+    "coreClaim": "AI is not just adding efficiency; it is redrawing where high-value judgment begins.",
+    "bodyPoints": [
+      "Recent public reports no longer frame AI as a distant capability but as a workflow-level operating layer.",
+      "The earliest impact is visible where highly educated work still depends on repeatable cognitive formatting.",
+      "That means the strategic question is no longer whether AI arrives, but where value migrates when it does."
+    ],
+    "evidence": "Evidence card: combine one labor-market or employer-expectation data point with one product adoption example that shows AI entering real knowledge workflows.",
+    "supportingFacts": [
+      "A same-language labor-market report documents expected task redistribution.",
+      "A public company or platform case shows AI now sits inside everyday work surfaces."
+    ],
+    "caseStudy": "Use one employer or software ecosystem example that makes the shift concrete.",
+    "visualIntent": "A premium editorial visual showing structured knowledge work dissolving into a new intelligent layer.",
+    "speakerAngle": "Lead with the conclusion, then explain why the old mental model breaks.",
+    "sources": [
+      {
+        "title": "Future of Jobs Report 2025",
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+        "publisher": "World Economic Forum",
+        "summary": "Employers expect AI and information-processing shifts to reshape tasks and required skills."
+      }
+    ]
+  },
+  {
+    "cardId": "c02",
+    "sectionId": "section-2",
+    "sectionTitle": "What is actually being restructured",
+    "pageGoal": "Separate role labels from the task layer that AI changes first.",
+    "coreClaim": "The real unit of disruption is the standardized cognitive step inside the role, not the role title itself.",
+    "bodyPoints": [
+      "Roles survive longer than their internal task compositions.",
+      "AI first compresses summarizing, formatting, searching, and draft assembly work.",
+      "The remaining premium shifts toward judgment, synthesis, taste, and accountability."
+    ],
+    "evidence": "Evidence card: pair one cross-occupation exposure analysis with one example of AI taking over structured intermediate steps.",
+    "supportingFacts": [
+      "Occupation-level exposure studies show uneven impact by task type.",
+      "Public product workflows reveal where AI is already replacing repetitive knowledge work steps."
+    ],
+    "caseStudy": "Use one productized AI workflow example that clearly replaces intermediate drafting or synthesis.",
+    "visualIntent": "A sleek premium slide image of layered workflow blocks being peeled apart and recomposed.",
+    "speakerAngle": "Correct the common misconception that whole jobs disappear in one move.",
+    "sources": [
+      {
+        "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+        "url": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
+        "publisher": "IMF",
+        "summary": "Generative AI exposure is uneven and especially relevant to advanced-economy, higher-skill work."
+      }
+    ]
+  },
+  {
+    "cardId": "c03",
+    "sectionId": "section-3",
+    "sectionTitle": "How the audience should respond",
+    "pageGoal": "Turn the diagnosis into action-ready judgment.",
+    "coreClaim": "The people who gain most are not those who merely use AI, but those who redesign their workflow around it first.",
+    "bodyPoints": [
+      "Learning prompts is less valuable than redesigning where work begins, branches, and gets reviewed.",
+      "The new advantage comes from multiplying judgment with systems, not from speeding up old routines alone.",
+      "That makes workflow redesign a strategic capability, not a productivity hack."
+    ],
+    "evidence": "Evidence card: use one public adoption pattern and one management or policy framing that connects AI usage to organizational redesign.",
+    "supportingFacts": [
+      "Public sources show capability gaps widening between experimentation and systematic use.",
+      "Leading commentary increasingly frames AI adoption as workflow redesign rather than isolated automation."
+    ],
+    "caseStudy": "Use one real-world team or professional workflow example with an explicit redesign loop.",
+    "visualIntent": "An elegant editorial image where decision paths converge into a sharper, higher-value workflow.",
+    "speakerAngle": "End with decisive guidance rather than abstract encouragement.",
+    "sources": [
+      {
+        "title": "OECD AI Policy Observatory",
+        "url": "https://oecd.ai/",
+        "publisher": "OECD",
+        "summary": "Public institutions and labor systems are adapting to AI-driven changes in work organization and capability needs."
+      }
+    ]
+  }
+]

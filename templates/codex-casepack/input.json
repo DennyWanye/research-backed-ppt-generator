@@ -1,0 +1,13 @@
+{
+  "topic": "替换成你的主题",
+  "audience": "替换成目标受众",
+  "stance": "替换成你想要成立的核心判断",
+  "targetLanguage": "zh-CN",
+  "targetPages": 9,
+  "researchCardsPath": "research-cards.json",
+  "imageOverrides": {
+    "s01": "assets/hero-cover.png",
+    "s04": "assets/hero-section-1.png",
+    "s06": "assets/hero-section-2.png"
+  }
+}

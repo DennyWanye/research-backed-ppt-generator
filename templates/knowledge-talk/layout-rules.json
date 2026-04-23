@@ -1,0 +1,11 @@
+{
+  "slideTypes": ["cover", "toc", "section-divider", "content", "summary"],
+  "contentSlide": {
+    "bodyPointCount": 3,
+    "mustIncludeEvidence": true,
+    "mustIncludeVisual": true
+  },
+  "summarySlide": {
+    "summaryPointCount": 3
+  }
+}

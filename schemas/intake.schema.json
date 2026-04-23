@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deck Request",
+  "type": "object",
+  "required": ["topic"],
+  "properties": {
+    "topic": { "type": "string", "minLength": 1 },
+    "audience": { "type": "string" },
+    "stance": { "type": "string" },
+    "targetLanguage": { "enum": ["en-US", "zh-CN"] },
+    "targetPages": { "type": "integer", "minimum": 8, "maximum": 10 },
+    "profile": { "const": "knowledge-talk" },
+    "sourceSeeds": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["title", "url"],
+      "properties": {
+        "title": { "type": "string" },
+        "url": { "type": "string" },
+        "publisher": { "type": "string" },
+        "summary": { "type": "string" }
+      }
+    }
+  }
+}

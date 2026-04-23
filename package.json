@@ -1,0 +1,32 @@
+{
+  "name": "research-backed-ppt-generator",
+  "version": "1.0.0",
+  "description": "Generate research-backed, speaker-ready, editable PPTX decks from a raw topic.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "generate": "tsx src/index.ts",
+    "import-image": "tsx src/import-image.ts",
+    "prepare-visuals": "tsx src/prepare-visuals.ts",
+    "sample": "PPT_ALLOW_LOW_FIDELITY_DRAFT=1 tsx src/index.ts --input examples/en-single-topic-input.json --output output/research-backed-sample.pptx"
+  },
+  "keywords": [
+    "pptx",
+    "ppt-generator",
+    "openspec",
+    "knowledge-talk",
+    "presentation"
+  ],
+  "author": "OpenAI Codex",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

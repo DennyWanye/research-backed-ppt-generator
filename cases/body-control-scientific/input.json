@@ -1,0 +1,19 @@
+{
+  "topic": "一个人如何真正控制自己的身体",
+  "audience": "运动训练者、教练，以及希望提升临场执行力的人",
+  "stance": "科学证据支持一个收窄后的版本：熟练动作在实战中更适合目标/效果导向的专注，而不是逐步监控身体细节；但新动作学习、纠错和安全训练阶段仍需要显性分解。",
+  "targetLanguage": "zh-CN",
+  "targetPages": 9,
+  "researchCardsPath": "research-cards.json",
+  "imageOverrides": {
+    "s01": "assets/s01-cover-image2.png",
+    "s02": "assets/s02-toc-image2.png",
+    "s03": "assets/s03-section-divider-image2.png",
+    "s04": "assets/s04-content-image2.png",
+    "s05": "assets/s05-section-divider-image2.png",
+    "s06": "assets/s06-content-image2.png",
+    "s07": "assets/s07-section-divider-image2.png",
+    "s08": "assets/s08-content-image2.png",
+    "s09": "assets/s09-summary-image2.png"
+  }
+}

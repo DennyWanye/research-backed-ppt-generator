@@ -1,0 +1,10 @@
+node_modules/
+.codex/
+openspec/
+dist/
+output/
+tmp/
+cases/**/visual-prep/
+.DS_Store
+*.log
+coverage/

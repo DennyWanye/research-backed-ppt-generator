@@ -1,0 +1,31 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14161d"/>
+      <stop offset="55%" stop-color="#1c2230"/>
+      <stop offset="100%" stop-color="#0e1015"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="30%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#5b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="72%" cy="65%" r="38%">
+      <stop offset="0%" stop-color="#c7a66a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#c7a66a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="360" cy="250" r="300" fill="url(#glowA)"/>
+  <circle cx="920" cy="440" r="240" fill="url(#glowB)"/>
+  <g opacity="0.35">
+    <path d="M110 550C250 430 340 610 470 505C625 380 710 540 842 444C940 372 1040 318 1155 380" stroke="#e5d1a7" stroke-width="4" fill="none"/>
+    <path d="M150 180C315 70 450 285 610 192C768 101 923 145 1105 228" stroke="#5b8cff" stroke-width="3" fill="none"/>
+  </g>
+  <rect x="820" y="92" width="314" height="514" rx="34" fill="none" stroke="#2f3948" stroke-width="2"/>
+  <rect x="854" y="132" width="248" height="152" rx="22" fill="#20283a" opacity="0.82"/>
+  <rect x="854" y="324" width="206" height="24" rx="12" fill="#c7a66a" opacity="0.88"/>
+  <rect x="854" y="366" width="212" height="18" rx="9" fill="#f5f1e8" opacity="0.18"/>
+  <rect x="854" y="398" width="178" height="18" rx="9" fill="#f5f1e8" opacity="0.12"/>
+  <circle cx="946" cy="498" r="56" fill="#c7a66a" opacity="0.26"/>
+  <circle cx="1046" cy="498" r="78" fill="#5b8cff" opacity="0.26"/>
+</svg>

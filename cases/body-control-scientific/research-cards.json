@@ -1,0 +1,110 @@
+[
+  {
+    "cardId": "c01",
+    "sectionId": "section-1",
+    "sectionTitle": "科学上成立的不是“放空”，而是外部目标焦点",
+    "pageGoal": "把原始观点校准为可被运动学习研究支持的表述。",
+    "coreClaim": "真正有效的身体控制，不是意识逐步微操肌肉，而是把注意力稳定地放在目标、效果和任务结果上。",
+    "bodyPoints": [
+      "运动学习研究反复区分内部焦点与外部焦点：前者盯身体怎么动，后者盯动作要产生什么效果。",
+      "constrained action hypothesis 认为，内部焦点会干扰原本自动运行的运动控制过程。",
+      "所以“将军下命令”可以保留为隐喻，但科学表达应是：设定清晰目标，让运动系统在目标约束下自组织。"
+    ],
+    "evidence": "证据卡：Wulf 等关于外部注意焦点的研究显示，关注动作效果通常比关注身体动作本身更有利于表现和学习。",
+    "supportingFacts": [
+      "外部焦点在平衡、投掷、跳跃、球类等任务中经常优于内部焦点。",
+      "外部焦点被认为能减少有意识干扰，让自动控制过程更顺畅。"
+    ],
+    "caseStudy": "投篮时盯篮筐和出手弧线，通常比实时想着手腕、手肘和肩膀每一步更接近实战状态。",
+    "visualIntent": "抽象科学视觉：大脑像指挥官发出目标光束，身体轮廓自然对齐目标，画面无文字。",
+    "speakerAngle": "先纠偏：不是神秘地放空，而是把意识从身体零件移到目标效果。",
+    "sources": [
+      {
+        "title": "The automaticity of complex motor skill learning as a function of attentional focus",
+        "url": "https://journals.sagepub.com/doi/10.1080/713756012",
+        "publisher": "Quarterly Journal of Experimental Psychology",
+        "summary": "提出并测试 constrained action hypothesis：内部焦点可能干扰自动控制，外部焦点促进运动系统自组织。"
+      },
+      {
+        "title": "Attentional focus and motor learning: a review of 15 years",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/1750984X.2012.723728",
+        "publisher": "International Review of Sport and Exercise Psychology",
+        "summary": "综述外部焦点相对内部焦点对运动表现和学习的优势。"
+      }
+    ]
+  },
+  {
+    "cardId": "c02",
+    "sectionId": "section-2",
+    "sectionTitle": "训练阶段需要脑子介入，因为自动化还没形成",
+    "pageGoal": "解释为什么新动作、纠错和安全学习阶段必须允许显性分解。",
+    "coreClaim": "只有当动作还没有形成稳定肌肉记忆时，意识才应该分步骤介入；训练的目的，是让身体以后不再需要这种介入。",
+    "bodyPoints": [
+      "Fitts 与 Posner 的三阶段模型说明，新技能早期需要认知阶段：理解目标、尝试动作顺序、依靠显性提示。",
+      "进入关联阶段后，训练者开始校准时机、力度、重心和转换细节。",
+      "真正的目标是自主阶段：动作更流畅、注意需求下降，执行时不必逐帧思考。"
+    ],
+    "evidence": "证据卡：运动学习阶段理论支持“训练时分解，熟练后自动化”的分工，而不是一开始就完全放手。",
+    "supportingFacts": [
+      "新动作需要反馈和纠错，否则容易把错误模式也训练成自动化。",
+      "分解练习是过渡手段，不是最终执行方式。"
+    ],
+    "caseStudy": "学习新的拳击组合、舞蹈动作或投篮动作时，慢练和拆练是为了建立正确动作程序；不是为了实战时继续慢慢想。",
+    "visualIntent": "科学训练场景：身体动作被半透明分解成几段轨迹，教练式反馈线条帮助校准，画面无文字。",
+    "speakerAngle": "给出边界：反对实战微操，不等于反对训练时讲技术。",
+    "sources": [
+      {
+        "title": "The role of strategies in motor learning",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330992/",
+        "publisher": "Current Opinion in Behavioral Sciences / PMC",
+        "summary": "介绍 Fitts 与 Posner 的认知、关联、自主三阶段，并讨论策略在运动学习中的作用。"
+      },
+      {
+        "title": "Is Implicit Motor Learning Preserved after Stroke? A Systematic Review with Meta-Analysis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161313/",
+        "publisher": "PLOS ONE / PMC",
+        "summary": "区分显性与隐性运动学习，说明运动自动化有不同获得路径。"
+      }
+    ]
+  },
+  {
+    "cardId": "c03",
+    "sectionId": "section-3",
+    "sectionTitle": "实战时最怕把熟练动作重新拆开",
+    "pageGoal": "用高压表现和 choking 研究论证为什么实战中要减少显性监控。",
+    "coreClaim": "熟练动作进入实战或压力情境时，脑子最重要的任务不是写动作说明书，而是维持目标、节奏和注意稳定。",
+    "bodyPoints": [
+      "explicit monitoring theory 认为，压力会让人过度关注动作过程，熟练技能因此从自动控制退回受控控制。",
+      "reinvestment 研究也显示，高压下反复思考动作方式可能损害表现。",
+      "更可靠的实战策略是：用短、清楚、外部目标导向的提示触发已训练动作，而不是临场重建技术细节。"
+    ],
+    "evidence": "证据卡：choking under pressure 研究支持“熟练动作怕显性监控”，但不支持完全无意识；它支持目标导向的安静专注。",
+    "supportingFacts": [
+      "压力下的自我意识和动作过程监控会增加表现崩溃风险。",
+      "高水平表现常见的状态不是无脑，而是低噪声、高目标清晰度。"
+    ],
+    "caseStudy": "比赛投篮、格斗出拳、舞台动作或临场反应中，越在关键时刻逐步想身体细节，越可能错过时机或动作变僵。",
+    "visualIntent": "高压实战场景：运动员处在安静聚焦状态，目标清晰发光，身体动作轨迹流畅，画面无文字。",
+    "speakerAngle": "收束成一句话：训练时教身体，实战时信身体；但信的是训练出来的身体。",
+    "sources": [
+      {
+        "title": "Choking under pressure: the neuropsychological mechanisms of incentive-induced performance decrements",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4322702/",
+        "publisher": "Frontiers in Behavioral Neuroscience / PMC",
+        "summary": "综述压力下表现崩溃机制，包括 explicit monitoring/self-focus 对熟练技能执行的干扰。"
+      },
+      {
+        "title": "Relations Among Reinvestment, Self-Regulation, and Perception of Choking Under Pressure",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6341961/",
+        "publisher": "Frontiers in Psychology / PMC",
+        "summary": "支持 reinvestment 理论：高压下有意识思考动作方式会损害运动输出。"
+      },
+      {
+        "title": "Optimizing performance through intrinsic motivation and attention for learning: The OPTIMAL theory",
+        "url": "https://gwulf.faculty.unlv.edu/wp-content/uploads/2014/05/Wulf-Lewthwaite-2016-OPTIMAL-Theory.pdf",
+        "publisher": "Psychonomic Bulletin & Review",
+        "summary": "提出外部焦点、自主支持和增强期待共同促进运动表现与学习。"
+      }
+    ]
+  }
+]

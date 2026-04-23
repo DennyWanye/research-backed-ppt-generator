@@ -1,0 +1,30 @@
+[
+  {
+    "cardId": "c01",
+    "sectionId": "section-1",
+    "sectionTitle": "替换成第一章标题",
+    "pageGoal": "替换成这一页的目标",
+    "coreClaim": "替换成这一页要成立的结论句",
+    "bodyPoints": [
+      "替换成要点 1",
+      "替换成要点 2",
+      "替换成要点 3"
+    ],
+    "evidence": "替换成证据卡内容",
+    "supportingFacts": [
+      "替换成支撑事实 1",
+      "替换成支撑事实 2"
+    ],
+    "caseStudy": "替换成案例说明",
+    "visualIntent": "替换成这一页 image2 主视觉要表达的含义",
+    "speakerAngle": "替换成这一页讲述时的口播角度",
+    "sources": [
+      {
+        "title": "替换成来源标题",
+        "url": "https://example.com",
+        "publisher": "替换成来源机构",
+        "summary": "替换成来源摘要"
+      }
+    ]
+  }
+]

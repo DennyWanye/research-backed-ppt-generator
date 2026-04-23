@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research Card",
+  "type": "object",
+  "required": ["cardId", "sectionId", "sectionTitle", "pageGoal", "coreClaim", "bodyPoints", "evidence", "visualIntent", "speakerAngle", "sources"],
+  "properties": {
+    "cardId": { "type": "string" },
+    "sectionId": { "type": "string" },
+    "sectionTitle": { "type": "string" },
+    "pageGoal": { "type": "string" },
+    "coreClaim": { "type": "string" },
+    "bodyPoints": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidence": { "type": "string" },
+    "supportingFacts": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "caseStudy": { "type": "string" },
+    "visualIntent": { "type": "string" },
+    "speakerAngle": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "intake.schema.json#/$defs/source" }
+    }
+  }
+}

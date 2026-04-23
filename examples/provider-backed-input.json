@@ -1,0 +1,13 @@
+{
+  "topic": "Why high-skill knowledge work is being restructured by AI",
+  "audience": "knowledge-first professionals and creators",
+  "stance": "AI does not hit every role evenly; it compresses standardized cognitive work first and rewards people who redesign their workflow early.",
+  "targetLanguage": "en-US",
+  "targetPages": 9,
+  "researchCardsPath": "provider-research-cards.json",
+  "imageOverrides": {
+    "s01": "assets/hero-override.svg",
+    "s04": "assets/hero-override.svg",
+    "s06": "assets/hero-override.svg"
+  }
+}

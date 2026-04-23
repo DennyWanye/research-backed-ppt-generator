@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research-Backed PPT Generator"
+  short_description: "Research-backed editable PPTX decks"
+  default_prompt: "Use $research-backed-ppt-generator to create a research-backed, speaker-ready PowerPoint deck from this topic."
+
+policy:
+  allow_implicit_invocation: true

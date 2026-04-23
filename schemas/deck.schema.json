@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deck Plan",
+  "type": "object",
+  "required": ["request", "brainstorm", "slides"],
+  "properties": {
+    "request": { "$ref": "intake.schema.json" },
+    "brainstorm": { "$ref": "brainstorm.schema.json" },
+    "slides": {
+      "type": "array",
+      "items": { "$ref": "slide.schema.json" }
+    }
+  }
+}

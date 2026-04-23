@@ -1,0 +1,27 @@
+{
+  "topic": "Why high-skill knowledge work is being restructured by AI",
+  "audience": "knowledge-first professionals and creators",
+  "stance": "AI does not hit every role evenly; it compresses standardized cognitive work first and rewards people who redesign their workflow early.",
+  "targetLanguage": "en-US",
+  "targetPages": 9,
+  "sourceSeeds": [
+    {
+      "title": "Future of Jobs Report 2025",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+      "publisher": "World Economic Forum",
+      "summary": "Global employers expect AI and information-processing shifts to reshape task composition and required skills."
+    },
+    {
+      "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+      "url": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
+      "publisher": "IMF",
+      "summary": "Generative AI has uneven exposure across occupations, especially in advanced economies and higher-skilled job categories."
+    },
+    {
+      "title": "OECD AI Policy Observatory",
+      "url": "https://oecd.ai/",
+      "publisher": "OECD",
+      "summary": "Public policy and labor-market institutions are adapting to AI-driven changes in work organization and capability needs."
+    }
+  ]
+}
